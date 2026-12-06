@@ -99,4 +99,4 @@ desktop.ini
 *~
 .sass-cache/
 .cache/
-config.bat
+.env
